@@ -12,6 +12,9 @@ public class Guard : MonoBehaviour
     public float stopDistance = 1f;
     public float loseSightTime = 2f;
 
+    [Header("Proximity")]
+    public float followDistance = 1.51f;   // il suit le joueur s'il est plus proche que ça, même sans le voir
+
     [Header("Vision")]
     public Light spotLight;
     public float viewDistance = 5.31f;
@@ -63,15 +66,18 @@ public class Guard : MonoBehaviour
         if (fallen) return;
 
         bool seen = CanSeePlayer();
-        if (seen) lastSeenTime = Time.time;
+        bool near = FlatDistance(player.position) < followDistance;
+        bool detected = seen || near;
 
-        if (!chasing && seen) StartChase();
+        if (detected) lastSeenTime = Time.time;
+
+        if (!chasing && detected) StartChase();
         else if (chasing && Time.time > lastSeenTime + loseSightTime) StopChase();
 
         if (chasing) Chase(FlatDistance(player.position));
 
-        // red while he sees the player or is chasing
-        spotLight.color = (seen || chasing) ? Color.red : originalSpotLightColor;
+        // red while he sees the player, is close to him, or is chasing
+        spotLight.color = (detected || chasing) ? Color.red : originalSpotLightColor;
     }
 
     // ---------- Chase ----------
@@ -226,5 +232,9 @@ public class Guard : MonoBehaviour
 
         Gizmos.color = Color.red;
         Gizmos.DrawRay(spotLight.transform.position, spotLight.transform.forward * viewDistance);
+
+        // distance de suivi (proximité)
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(transform.position, followDistance);
     }
 }

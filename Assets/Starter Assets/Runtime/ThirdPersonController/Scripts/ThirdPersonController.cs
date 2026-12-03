@@ -78,6 +78,10 @@ namespace StarterAssets
         // Set to false by LockMovementState while an attack animation plays.
         [HideInInspector] public bool canMove = true;
 
+        // Can be called from a UnityEvent (e.g. Invoke Events of the Condition Watcher)
+        public void LockMovement() => canMove = false;
+        public void UnlockMovement() => canMove = true;
+
         // cinemachine
         private float _cinemachineTargetYaw;
         private float _cinemachineTargetPitch;
@@ -138,7 +142,7 @@ namespace StarterAssets
         private void Start()
         {
             _cinemachineTargetYaw = CinemachineCameraTarget.transform.rotation.eulerAngles.y;
-            
+
             _hasAnimator = TryGetComponent(out _animator);
             _controller = GetComponent<CharacterController>();
             _input = GetComponent<StarterAssetsInputs>();
