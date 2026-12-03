@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-9032930569288141776
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-punch-with-splats_{-9032930569288141776}
+  m_AudioClip: {fileID: 8300000, guid: 9d738183d8a03fd4880cabdb0fce1910, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-8242071153544030450
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bright-sword-impact_{-8242071153544030450}
+  m_AudioClip: {fileID: 8300000, guid: c12ee7a378d81b446a12a892536f8b2e, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-5771081554041957638
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-knife-stab_{-5771081554041957638}
+  m_AudioClip: {fileID: 8300000, guid: 73980a67885a8e54797a8c5432737e2b, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-4992824397654570106
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-glassy-punch-impact_{-4992824397654570106}
+  m_AudioClip: {fileID: 8300000, guid: 9c147bf5803b15e43b3609253b84b3a2, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-4407785467949545220
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-punching-impact_{-4407785467949545220}
+  m_AudioClip: {fileID: 8300000, guid: 1d79924b501b06a43819ea51307b54cc, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2005252353922260741
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-small-sword-swing-hit-2_{-2005252353922260741}
+  m_AudioClip: {fileID: 8300000, guid: 65bf1a8936b29d44d96a8c86e00e9e42, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1666011989213063051
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-sword-slash-hit_{1666011989213063051}
+  m_AudioClip: {fileID: 8300000, guid: 1466055b7fcc62b4b9fa3ff09151dfe5, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &3718663887870575510
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-body-punch-hit_{3718663887870575510}
+  m_AudioClip: {fileID: 8300000, guid: 6be514793e1bac946b9cb97106055310, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ImpactContainer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 3718663887870575510}
+  - {fileID: -8242071153544030450}
+  - {fileID: -4992824397654570106}
+  - {fileID: -5771081554041957638}
+  - {fileID: -9032930569288141776}
+  - {fileID: -4407785467949545220}
+  - {fileID: -2005252353922260741}
+  - {fileID: 1666011989213063051}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 1
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0

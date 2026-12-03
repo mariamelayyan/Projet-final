@@ -9,6 +9,8 @@ using UnityEngine.Events;
 ///   Si elle en sort, il abandonne : il reste sur place, ou erre si Wander When Lost est coché.
 /// Le PNJ se tourne avant d'avancer et, au contact, se tourne vers la cible.
 /// Hitbox (optionnelle) : allumée et éteinte par les événements HitboxOn / HitboxOff du clip d'attaque.
+/// Attaques multiples : un Float "attackIndex" (0, 1, 2...) choisit le clip dans le Blend Tree d'attaque.
+/// Halt() : arrête le PNJ pour de bon (victoire ou défaite du joueur).
 /// </summary>
 [RequireComponent(typeof(NavMeshAgent))]
 public class NPCFollower : MonoBehaviour
@@ -41,6 +43,8 @@ public class NPCFollower : MonoBehaviour
     [SerializeField] private string walkParameter = "walking";
     [Tooltip("Nom exact du Bool de course dans l'Animator Controller (vrai quand le PNJ court vers la cible)")]
     [SerializeField] private string chaseParameter = "run";
+    [Tooltip("Nom de l'état idle dans l'Animator, utilisé par Halt() pour couper l'attaque tout de suite. Vide = l'attaque en cours se termine seule")]
+    [SerializeField] private string idleState = "anim";
 
     [Header("Attack")]
     [Tooltip("Coché = le PNJ attaque la cible quand elle est dans la zone de contact")]
@@ -49,6 +53,10 @@ public class NPCFollower : MonoBehaviour
     [SerializeField] private float attackCooldown = 1.5f;
     [Tooltip("Nom exact du Trigger d'attaque dans l'Animator Controller. Vide = aucune animation, l'événement est quand même déclenché")]
     [SerializeField] private string attackTrigger = "attack";
+    [Tooltip("Nom exact du Float dans l'Animator Controller qui choisit l'attaque dans le Blend Tree (0, 1, 2...). Vide = une seule attaque")]
+    [SerializeField] private string attackIndexParameter = "attackIndex";
+    [Tooltip("Nombre d'attaques différentes dans le Blend Tree (ex. : slash1, slash2, stab = 3)")]
+    [SerializeField] private int attackCount = 3;
     [Tooltip("Coché = le PNJ n'attaque que s'il voit la cible (aucun obstacle entre ses yeux et elle)")]
     [SerializeField] private bool requireLineOfSight = true;
     [Tooltip("Cube trigger (CES) enfant de la main. Allumé par l'événement d'animation HitboxOn, éteint par HitboxOff (ou par le CES quand le coup touche). Vide = aucune hitbox")]
@@ -100,6 +108,8 @@ public class NPCFollower : MonoBehaviour
     private bool hasWalkParameter;
     private bool hasChaseParameter;
     private bool hasAttackTrigger;
+    private bool hasAttackIndex;
+    private int lastAttack = -1;
     private float nextAttackTime;
     private float attackStartTime = -10f;
 
@@ -128,7 +138,10 @@ public class NPCFollower : MonoBehaviour
             if (runWhenChasing)
                 hasChaseParameter = CheckParameter(chaseParameter, AnimatorControllerParameterType.Bool, "la course utilisera l'animation de marche");
             if (canAttack)
+            {
                 hasAttackTrigger = CheckParameter(attackTrigger, AnimatorControllerParameterType.Trigger, "l'attaque n'aura pas d'animation");
+                hasAttackIndex = CheckParameter(attackIndexParameter, AnimatorControllerParameterType.Float, "une seule attaque sera jouée");
+            }
         }
 
         if (target == null)
@@ -244,8 +257,28 @@ public class NPCFollower : MonoBehaviour
 
         nextAttackTime = Time.time + attackCooldown;
         attackStartTime = Time.time;
-        if (hasAttackTrigger) animator.SetTrigger(attackTrigger);
+        if (hasAttackTrigger)
+        {
+            // Le Float est réglé avant le Trigger : le Blend Tree joue exactement le clip choisi
+            if (hasAttackIndex) animator.SetFloat(attackIndexParameter, PickAttack());
+            animator.SetTrigger(attackTrigger);
+        }
         onAttack.Invoke();
+    }
+
+    /// <summary>
+    /// Choisit une attaque au hasard (0, 1, 2...) sans répéter la précédente.
+    /// Retourne toujours un nombre entier, pour que le Blend Tree joue un seul clip.
+    /// </summary>
+    private int PickAttack()
+    {
+        if (attackCount <= 1) return 0;
+
+        int index;
+        do { index = Random.Range(0, attackCount); }
+        while (index == lastAttack);
+        lastAttack = index;
+        return index;
     }
 
     /// <summary>
@@ -263,6 +296,34 @@ public class NPCFollower : MonoBehaviour
     public void HitboxOff()
     {
         if (hitbox != null && hitbox.activeSelf) hitbox.SetActive(false);
+    }
+
+    /// <summary>
+    /// Arrête le PNJ pour de bon (victoire ou défaite du joueur) : plus d'attaque, plus de déplacement.
+    /// À appeler depuis un UnityEvent (ex. : Invoke Events du Condition Watcher) ou depuis un script.
+    /// </summary>
+    public void Halt()
+    {
+        canAttack = false;
+        enabled = false;   // plus de poursuite : Update() ne tourne plus
+
+        if (agent != null && agent.isOnNavMesh)
+        {
+            agent.ResetPath();
+            agent.velocity = Vector3.zero;
+        }
+
+        HitboxOff();
+
+        if (animator != null)
+        {
+            if (hasAttackTrigger) animator.ResetTrigger(attackTrigger);
+            if (hasWalkParameter) animator.SetBool(walkParameter, false);
+            if (hasChaseParameter) animator.SetBool(chaseParameter, false);
+            animator.speed = 1f;
+            // Coupe l'attaque en cours : retour immédiat à l'état idle
+            if (!string.IsNullOrEmpty(idleState)) animator.CrossFade(idleState, 0.1f);
+        }
     }
 
     /// <summary>

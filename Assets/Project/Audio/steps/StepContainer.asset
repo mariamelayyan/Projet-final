@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-7586760213829604735
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-hiking-boot-footsteps-on-stone 1_{-7586760213829604735}
+  m_AudioClip: {fileID: 8300000, guid: bd7e7c408026b6a4aa5974c0ec3c2bcd, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-7143646598076104810
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-hiking-boot-footsteps-on-stone 3_{-7143646598076104810}
+  m_AudioClip: {fileID: 8300000, guid: e8c6f4f1d141a24448d5ff3b1c1c52b9, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3265104090998395710
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-hiking-boot-footsteps-on-stone 2_{-3265104090998395710}
+  m_AudioClip: {fileID: 8300000, guid: 48d3c444de02c90419188c3fc2ebac61, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2579843485788082179
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-hiking-boot-footsteps-on-stone_{2579843485788082179}
+  m_AudioClip: {fileID: 8300000, guid: c44b974ac72e56d4abc56992f81772d1, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &4696257798841224072
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-hiking-boot-footsteps-on-stone 4_{4696257798841224072}
+  m_AudioClip: {fileID: 8300000, guid: 54366afec9ced8948a43ed8d057de40f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &5987019353578642776
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-hiking-boot-footsteps-on-stone 5_{5987019353578642776}
+  m_AudioClip: {fileID: 8300000, guid: 977faf9e4ecf64f4bbca05c410d7504d, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: StepContainer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 2579843485788082179}
+  - {fileID: -7586760213829604735}
+  - {fileID: -3265104090998395710}
+  - {fileID: -7143646598076104810}
+  - {fileID: 4696257798841224072}
+  - {fileID: 5987019353578642776}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 0
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0

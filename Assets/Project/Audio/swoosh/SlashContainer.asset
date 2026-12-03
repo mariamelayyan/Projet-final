@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-6923421116184430790
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-39_{-6923421116184430790}
+  m_AudioClip: {fileID: 8300000, guid: cb064e2d615b479488b81b6089682855, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-6791142036168241981
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-19_{-6791142036168241981}
+  m_AudioClip: {fileID: 8300000, guid: f7e3fc6a0858d4b479e611ea0883e6f1, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-6308683573004343101
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-8_{-6308683573004343101}
+  m_AudioClip: {fileID: 8300000, guid: b71da7b420fb42144bfa68fded6d7a06, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3426408932585511657
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-11_{-3426408932585511657}
+  m_AudioClip: {fileID: 8300000, guid: 9a56066a27e679c45a7a920eb8d92d82, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3340590410381977141
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-7_{-3340590410381977141}
+  m_AudioClip: {fileID: 8300000, guid: abf31420c5ae25649a3e5ca537c06ae6, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-1630943145250309888
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-4_{-1630943145250309888}
+  m_AudioClip: {fileID: 8300000, guid: d958aa14f9c631d49a8536e5225d4852, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-1388328676196467542
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-20_{-1388328676196467542}
+  m_AudioClip: {fileID: 8300000, guid: cfe54e40110d34243be5f1c7325bad74, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &3435477619431565908
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-38_{3435477619431565908}
+  m_AudioClip: {fileID: 8300000, guid: 61b43db96500edb4fb57dd86bbd20dbe, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &5665268006503726901
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-35_{5665268006503726901}
+  m_AudioClip: {fileID: 8300000, guid: b3a193890817c0342b26c9691080cc64, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &5955475326456429372
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-41_{5955475326456429372}
+  m_AudioClip: {fileID: 8300000, guid: a88a0cab012d4334caec0e4b6747a73b, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SlashContainer
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 8624093508293262902}
+  - {fileID: 8814456696084959054}
+  - {fileID: -6791142036168241981}
+  - {fileID: -1388328676196467542}
+  - {fileID: 5665268006503726901}
+  - {fileID: 3435477619431565908}
+  - {fileID: -6923421116184430790}
+  - {fileID: 5955475326456429372}
+  - {fileID: 7595028289163350786}
+  - {fileID: -1630943145250309888}
+  - {fileID: -3340590410381977141}
+  - {fileID: -6308683573004343101}
+  - {fileID: 8279778268792466052}
+  - {fileID: -3426408932585511657}
+  - {fileID: 7678013974506604637}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 1
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &7595028289163350786
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-2_{7595028289163350786}
+  m_AudioClip: {fileID: 8300000, guid: 115e84f1edc17ae4aa9fdeabfec85e62, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &7678013974506604637
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-13_{7678013974506604637}
+  m_AudioClip: {fileID: 8300000, guid: ce579a455fc590a4b91d84919fbe679a, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &8279778268792466052
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-swish-9_{8279778268792466052}
+  m_AudioClip: {fileID: 8300000, guid: 6c7a96a7f3a83984abe5568a36e3041c, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &8624093508293262902
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-3_{8624093508293262902}
+  m_AudioClip: {fileID: 8300000, guid: 3459a0d0766803946aec648659dbb77f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &8814456696084959054
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: soundza-bamboo-swoosh-18_{8814456696084959054}
+  m_AudioClip: {fileID: 8300000, guid: 1f12370616a71ac4ca89ed18ddda07c7, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
