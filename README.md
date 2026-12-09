@@ -23,3 +23,5 @@
 | Pickup Plastic Sound | Effet sonore | Vinrax | [OpenGameArt](https://opengameart.org/content/pickupplastic-sound) | CC-BY 3.0 |
 | Collider Event System | Système d'événements de collision (Unity) | jfcartier | [GitHub](https://github.com/jfcmontmorency/collider-event-system/tree/main) | MIT License |
 | Scripts / Assistance au code | Outil d'intelligence artificielle | Anthropic (Claude) | [Claude](https://claude.ai/) | Selon les conditions d'utilisation d'Anthropic |
+| MedievalSharp | Police d'écriture | Wojciech Kalinowski | [Google Fonts](https://fonts.google.com/specimen/MedievalSharp) | SIL Open Font License 1.1 (OFL) |
+| Alegreya Sans | Police d'écriture | Juan Pablo del Peral | [Google Fonts](https://fonts.google.com/specimen/Alegreya+Sans) | SIL Open Font License 1.1 (OFL) |
