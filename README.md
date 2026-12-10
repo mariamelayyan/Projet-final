@@ -16,11 +16,13 @@
 | Hiking Boot | Effet sonore | Soundza | [Soundza](https://soundza.com/sound/hiking-boot-footsteps-on-stone) | CC0 |
 | Footsteps on Stone | Effet sonore | Soundza | [Soundza](https://soundza.com/packs/footsteps-sound-effects-wood-stone-metal-grass-gravel-and-snow) | CC0 |
 | Shiny Item Pickup | Effet sonore | Soundza | [Soundza](https://soundza.com/sound/shiny-item-pickup) | CC0 |
+| Button Tick | Effet sonore (interface utilisateur – clic de bouton) | Soundza | [Soundza](https://soundza.com/sound/button-tick) | CC0 |
 | Sword & Swish SFX | Effets sonores (épées) | StarNinjas | [Soundza](https://soundza.com/free-sample-packs/video-game-sound-effects) | CC0 |
 | RPG Sound Pack | Effets sonores (RPG) | artisticdude, Kenney, LEGIT Audio, Delta12 Studio | [Soundza](https://soundza.com/packs/rpg-sound-pack) | CC0 |
 | Sword Draw and Sheath (Sword Unsheathe) | Effet sonore | artisticdude / Kenney | [Soundza](https://soundza.com/packs/rpg-sound-pack) | CC0 |
 | Key Pickup 2 | Effet sonore | Vinrax | [OpenGameArt](https://opengameart.org/content/key-pickup-2) | CC-BY 3.0 |
 | Pickup Plastic Sound | Effet sonore | Vinrax | [OpenGameArt](https://opengameart.org/content/pickupplastic-sound) | CC-BY 3.0 |
+| Badges Pack of Knights Shields | Éléments graphiques 2D (badges et boucliers médiévaux) | Freepik - Magnific.com | [Magnific](https://www.magnific.com/free-vector/badges-pack-knights-shields_1354955.htm) | Free for commercial use WITH ATTRIBUTION |
 | Collider Event System | Système d'événements de collision (Unity) | jfcartier | [GitHub](https://github.com/jfcmontmorency/collider-event-system/tree/main) | MIT License |
 | Scripts / Assistance au code | Outil d'intelligence artificielle | Anthropic (Claude) | [Claude](https://claude.ai/) | Selon les conditions d'utilisation d'Anthropic |
 | MedievalSharp | Police d'écriture | Wojciech Kalinowski | [Google Fonts](https://fonts.google.com/specimen/MedievalSharp) | SIL Open Font License 1.1 (OFL) |
