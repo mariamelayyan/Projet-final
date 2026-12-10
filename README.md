@@ -1,5 +1,13 @@
-# Crédits des assets
-
+# Evasion
+  
+Dans ce jeu d'aventure médiéval en style low-poly, vous incarnez un prisonnier qui tente de s'échapper d'un donjon. Pour retrouver votre liberté, vous devrez trouver une clé pour sortir de votre cellule, échapper à un gardien en le piégeant dans une trappe et récupérer son armure. Enfin, vous devrez affronter un monstre pour réussir à terminer votre aventure.
+  
+## Crédits des assets
+Mariam Elayyan
+Interactivité ludique | 2026  
+Techniques d'intégration multimédias  
+Collège Montmorency    
+  
 | Asset | Type | Auteur | Source | Licence |
 |---|---|---|---|---|
 | Polygon Sampler Pack | Environnement 3D | Synty Studios | [Unity Asset Store](https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-art-by-synty-207048) | Standard Unity Asset Store EULA |
