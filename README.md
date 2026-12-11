@@ -1,7 +1,16 @@
 # Evasion
   
 Dans ce jeu d'aventure médiéval en style low-poly, vous incarnez un prisonnier qui tente de s'échapper d'un donjon. Pour retrouver votre liberté, vous devrez trouver une clé pour sortir de votre cellule, échapper à un gardien en le piégeant dans une trappe et récupérer son armure. Enfin, vous devrez affronter un monstre pour réussir à terminer votre aventure.
-  
+
+## Contrôles
+WASD : se déplacer  
+Espace : sauter  
+Shift : courir  
+Clic droit : attaquer  
+
+## page itch.io
+https://mariam-elayyan.itch.io/evasion
+
 ## Crédits des assets
 Mariam Elayyan
 Interactivité ludique | 2026  
